@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - AutoPrime</title>
+    <link rel="stylesheet" href="./Assets/style.css" />
+    <link rel="stylesheet" href="./Assets/about.css" />
+    <link
+      rel="shortcut icon"
+      href="./Assets/images/logo.jpg"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <a href="./index.html" class="logo">AutoPrime</a>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html" class="active">About</a></li>
+        <li><a href="./services.html">Services</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>About AutoPrime</h1>
+      <p>Your trusted partner in automotive excellence since 2010</p>
+    </section>
+
+    <!-- About Content -->
+    <section class="section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Our Story</h2>
+            <p>
+              AutoPrime was founded with a simple mission: to make car buying
+              and selling as easy and transparent as possible. What started as a
+              small family dealership has grown into one of the most trusted
+              names in the automotive industry.
+            </p>
+            <p>
+              With over 14 years of experience, we have helped thousands of
+              customers find their perfect vehicle. Our team of automotive
+              experts is dedicated to providing personalized service that meets
+              your unique needs and budget.
+            </p>
+            <p>
+              We believe in building lasting relationships with our customers.
+              That's why so many of our clients come back to us when it's time
+              for their next vehicle, and why they recommend us to their friends
+              and family.
+            </p>
+          </div>
+          <div class="about-image">
+            <img
+              src="https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=600"
+              alt="AutoPrime Showroom"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section vision-section">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>Our Mission</h2>
+            <p>
+              To provide exceptional automotive services that exceed customer
+              expectations through transparency, quality, and integrity. We
+              strive to make car ownership accessible and enjoyable for
+              everyone.
+            </p>
+          </div>
+          <div class="about-text">
+            <h2>Our Vision</h2>
+            <p>
+              To be the most trusted car dealership, recognized for our
+              commitment to customer satisfaction, innovative solutions, and
+              community involvement. We aim to revolutionize the car buying
+              experience.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">What Sets Us Apart</h2>
+        <div class="features-list">
+          <div class="feature-item card">
+            <div>
+              <h3>Award Winning</h3>
+              <p>Recognized as Best Dealership 2023</p>
+            </div>
+          </div>
+          <div class="feature-item card">
+            <div>
+              <h3>Expert Team</h3>
+              <p>50+ certified automotive professionals</p>
+            </div>
+          </div>
+          <div class="feature-item card">
+            <div>
+              <h3>500+ Vehicles</h3>
+              <p>Large inventory of quality cars</p>
+            </div>
+          </div>
+          <div class="feature-item card">
+            <div>
+              <h3>10,000+ Happy Customers</h3>
+              <p>And counting every day</p>
+            </div>
+          </div>
+          <div class="feature-item card">
+            <div>
+              <h3>5 Locations</h3>
+              <p>Convenient showrooms near you</p>
+            </div>
+          </div>
+          <div class="feature-item card">
+            <div>
+              <h3>Extended Hours</h3>
+              <p>Open 7 days a week for you</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>AutoPrime</h3>
+          <p>Your trusted partner in finding the perfect vehicle since 2010.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About Us</a>
+          <a href="./services.html">Services</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>123 Auto Drive, Car City</p>
+          <p>+92 0000000000</p>
+          <p>info@autoprime.com</p>
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AutoPrime.</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".nav-links").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>

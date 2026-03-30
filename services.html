@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Services - AutoPrime</title>
+    <link rel="stylesheet" href="./Assets/style.css" />
+    <link rel="stylesheet" href="./Assets/services.css" />
+    <link
+      rel="shortcut icon"
+      href="./Assets/images/logo.jpg"
+      type="image/x-icon"
+    />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <a href="./index.html" class="logo">AutoPrime</a>
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./services.html" class="active">Services</a></li>
+        <li><a href="./contact.html">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Our Services</h1>
+      <p>Comprehensive automotive solutions tailored to your needs</p>
+    </section>
+
+    <!-- Main Services -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">What We Offer</h2>
+        <div class="cards-grid">
+          <div class="service-card">
+            <h3>Car Selling</h3>
+            <p>
+              Get the best value for your current vehicle. We offer fair prices
+              and hassle-free transactions. Sell your car in as little as 24
+              hours with our instant cash offer service.
+            </p>
+            <a href="./contact.html" class="btn">Get a Quote</a>
+          </div>
+          <div class="service-card">
+            <h3>Car Buying</h3>
+            <p>
+              Browse our extensive inventory of quality vehicles. From
+              budget-friendly options to luxury models, we have something for
+              everyone. Easy financing available.
+            </p>
+            <a href="./contact.html" class="btn">Browse Cars</a>
+          </div>
+          <div class="service-card">
+            <h3>Car Maintenance</h3>
+            <p>
+              Keep your vehicle running smoothly with our expert maintenance
+              services. Oil changes, tire rotations, brake inspections, and
+              complete vehicle checkups by certified technicians.
+            </p>
+            <a href="./contact.html" class="btn">Book Service</a>
+          </div>
+          <div class="service-card">
+            <h3>Test Drive</h3>
+            <p>
+              Experience your potential new car firsthand. Schedule a test drive
+              at your convenience and let our team help you find the perfect
+              match for your lifestyle and preferences.
+            </p>
+            <a href="./contact.html" class="btn">Schedule Test Drive</a>
+          </div>
+          <div class="service-card">
+            <h3>Financing</h3>
+            <p>
+              Flexible financing options to fit your budget. Work with our
+              financial experts to find the best loan rates and payment plans.
+              Quick approvals and transparent terms.
+            </p>
+            <a href="./contact.html" class="btn">Apply Now</a>
+          </div>
+          <div class="service-card">
+            <h3>Warranty</h3>
+            <p>
+              Comprehensive warranty packages for peace of mind. Extended
+              coverage options available for all makes and models. Protection
+              against unexpected repair costs.
+            </p>
+            <a href="./contact.html" class="btn">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Services -->
+    <section
+      class="section additional-section"
+      style="background-color: #f4f4f5"
+    >
+      <div class="container">
+        <h2 class="section-title">Additional Services</h2>
+        <div class="cards-grid">
+          <div class="card">
+            <h3>Vehicle Inspection</h3>
+            <p>
+              Thorough 150-point inspection on all vehicles. Detailed condition
+              reports for informed buying decisions.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Vehicle Delivery</h3>
+            <p>
+              Can't pick up your new car? We offer doorstep delivery service
+              within 100 miles of our locations.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Trade-In</h3>
+            <p>
+              Use your current vehicle as credit towards a new purchase.
+              Competitive trade-in values guaranteed.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Documentation</h3>
+            <p>
+              Complete paperwork assistance including registration, insurance
+              coordination, and title transfer.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section">
+      <div class="container" style="text-align: center">
+        <h2 class="section-title">Ready to Get Started?</h2>
+        <p style="max-width: 600px; margin: 0 auto 2rem">
+          Contact us today to learn more about our services or schedule an
+          appointment. Our team is ready to help you with all your automotive
+          needs.
+        </p>
+        <a href="./contact.html" class="btn">Contact Us Now</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>AutoPrime</h3>
+          <p>Your trusted partner in finding the perfect vehicle since 2010.</p>
+        </div>
+        <div class="footer-section">
+          <h3>Quick Links</h3>
+          <a href="./index.html">Home</a>
+          <a href="./about.html">About Us</a>
+          <a href="./services.html">Services</a>
+          <a href="./contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h3>Contact Info</h3>
+          <p>123 Auto Drive, Car City</p>
+          <p>+92 0000000000</p>
+          <p>info@autoprime.com</p>
+        </div>
+        <div class="footer-section">
+          <h3>Follow Us</h3>
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AutoPrime.</p>
+      </div>
+    </footer>
+
+    <script>
+      function toggleMenu() {
+        document.querySelector(".nav-links").classList.toggle("active");
+      }
+    </script>
+  </body>
+</html>
